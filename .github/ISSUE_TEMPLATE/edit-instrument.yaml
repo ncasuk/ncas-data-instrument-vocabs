@@ -172,6 +172,10 @@ body:
         - ncas-lidar-aerosol-1
         - ncas-sonic-6
         - ncas-sonic-5
+        - ncas-analyser-n2o-co-1
+        - ncas-analyser-co2-ch4-h2o-1
+        - ncas-pdd-h2-1
+        - ncas-analyser-ch4-c2h6-1 
         - stfc-temperature-rh-1
         - uea-aws-1
         - uea-aws-2
